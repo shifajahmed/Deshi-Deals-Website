@@ -1,24 +1,69 @@
-# <img src="./assets/logo.png" width=40> Deshi Deals
+🛍️ Deshi Deals E-commerce Website
 
-## Learning of Tailwind , DaisyUI & DOM
+🔗 Live Demo: Add your live link here
 
-- Tailwind in a nutshell : What , Why , How
-- DaisyUI in a nutshell : What , why , How
-- All About Document object Model
-- All About events ( click , mouse , key , form) scroll , clipboard , touch
-- Way of selecting Element
-  - ID
-  - Class
-  - tagName
-  - querySelector
-  - querySelectorAll
-- Way of Manipulating Elements
 
-  - Manipulate content ( innerText, innerHTML , textContent )
-  - Manipulate Attribute ( src , title & others )
-  - Manipulate Style
-  - Manipulating Class
+📌 Overview
 
-- The Concept of Event Delegation
-- Event Bubbling issue
-- Global Variable Technique
+Deshi Deals is a front-end e-commerce application built to demonstrate dynamic cart management and real-time UI updates using vanilla JavaScript.
+
+The application allows users to add products to a cart, automatically calculate totals, track item quantities, and reset cart data without reloading the page. The project emphasizes structured DOM interaction, event-driven logic, and consistent state updates.
+
+This is a functional implementation focused on interaction logic rather than static layout only.
+
+
+🚀 Features
+
+Product listing with structured layout
+
+Add-to-cart functionality with instant rendering
+
+Real-time total price calculation
+
+Automatic cart quantity tracking
+
+Clear cart with full state reset
+
+Event-based interaction handling
+
+Responsive user interface
+
+
+🧠 Architecture & Logic
+
+Event listeners attached dynamically to multiple product buttons
+
+DOM traversal and querying for structured data extraction
+
+Runtime element creation and injection into cart container
+
+Incremental state updates for total price and quantity
+
+Explicit numeric conversion to ensure calculation accuracy
+
+
+🛠️ Tech Stack
+
+HTML5
+
+Tailwind CSS
+
+JavaScript (ES6)
+
+
+📱 Responsiveness
+
+The layout adapts to different screen sizes and maintains usability across desktop and mobile environments.
+
+
+🔮 Future Enhancements
+
+Per-product quantity management
+
+Duplicate prevention logic
+
+Discount and coupon system
+
+Local storage cart persistence
+
+Backend and payment integration
